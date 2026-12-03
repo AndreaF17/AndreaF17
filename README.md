@@ -1,45 +1,44 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Andrea Ferrario
-=======================================================================================================================================
+# Hi, I'm Andrea 👋
 
-Cybersecurity Specialist
-------------------------
+**Cybersecurity specialist** from Varese, Italy, working on both sides of the fence: offensive security (penetration
+testing, red teaming) and defensive security (detection, SIEM, incident response). I like building the tools I need
+and running real infrastructure to learn how it breaks.
 
-I'm an Italian guy interested in Cyber-Sec, Networking, and developing software. 
+## What I do
 
-From a young age, I was captivated by the world of computers. My journey commenced in middle school, where I embarked on a self-taught exploration of HTML. This initial spark ignited a lifelong passion for Computer Science.
+- 🗡️ **Offensive security**: web, network and Active Directory penetration tests, red team engagements, and the
+  tooling around them, from reconnaissance to reporting
+- 🛡️ **Defensive security**: SIEM and detection engineering, log pipelines, WAF and threat-intel driven blocking
+- 🏗️ **Infrastructure**: a multi-site home lab with Kubernetes (K3s + Flux GitOps), a self-hosted WireGuard mesh,
+  single sign-on for everything, and metrics and logs end to end
+- 🧰 **Self-hosted tools**: small, focused open-source software for home labs and security work
 
-In pursuit of my passion, I pursued a high school education in Italy with a specialized focus on Computer Science. Over the years, I garnered a comprehensive understanding, ranging from the fundamentals of PC operations to proficiency in multiple programming languages, networking protocols, database architecture, and cybersecurity principles.
+## Featured projects
 
-A pivotal moment in my journey occurred during a transformative exchange year in Knoxville, Tennessee. It was there that I had the privilege of being mentored by a seasoned professional in cybersecurity (my host dad). Introduced to the fascinating realm of penetration testing, I was enthralled by its complexities and challenges.
+| Project | What it is |
+|---|---|
+| [**MazeDNS**](https://github.com/amaze-labs/MazeDNS) | Self-hosted DNS filtering: blocklists, AI-assisted domain classification, one control plane for resolvers on many sites, DoH/DoT |
+| [**MazeRegistryUI**](https://github.com/amaze-labs/MazeRegistryUI) | See what is inside your container registries: images, tags and sizes |
+| [**MazeCD**](https://github.com/amaze-labs/MazeCD) | Mobile-first PWA to watch several ArgoCD instances from one screen |
+| [**esimctl**](https://github.com/AndreaF17/esimctl) | Native eSIM (SGP.22) manager for MBIM modems on Linux, with a TUI |
+| [**netbird-glinet-integration**](https://github.com/AndreaF17/netbird-glinet-integration) | The NetBird VPN client packaged for GL.iNet routers |
+| [**CVE-2024-44349**](https://github.com/AndreaF17/PoC-CVE-2024-44349) | SQL injection I found in Anteeo WMS 4.7.31, with a proof of concept |
 
-I pursued a Bachelor's degree in Computer Science at the [Univesity of Insubria](https://www.uninsubria.it/). During my final year I engaged in an internship at [Cybergon](https://cybergon.com/), an esteemed Italian cybersecurity company. Here, I undertook a significant project: the implementation of an on-premise distributed malware analysis system, leveraging the Open-Source Project [CapeV2](https://github.com/kevoreilly/CAPEv2). Upon the culmination of my internship, I was offered a position as a cybersecurity specialist.
+More under [**amaze-labs**](https://github.com/amaze-labs), where I publish self-hosted tools for home labs.
 
-Driven by a thirst for knowledge and a commitment, I embarked on a part-time journey at Cybergon while pursuing a Master's degree in Cybersecurity at the [University of Milan](https://www.unimi.it/). This dual commitment has allowed me to integrate theoretical insights with practical experiences, honing my skills in both offensive (Red Team) and defensive (Blue Team) strategies.
+## Background
 
-As I continue to evolve professionally, I am actively pursuing certifications such as [CPTS](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist) (Red Team) and [CDSA](https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst) (Blue Team) from [HTB](https://academy.hackthebox.com), further enriching my expertise in the field. Moreover, I devote time to personal projects in my home lab, exploring advanced topics like Active Directory and Kubernetes, which serve as both learning opportunities and avenues for innovation.
+- 🇺🇸 Exchange year in Knoxville, Tennessee, where a mentor in the field introduced me to penetration testing
+- 🎓 B.Sc. in Computer Science, [University of Insubria](https://www.uninsubria.it/): thesis internship on a
+  distributed malware analysis platform built on [CAPEv2](https://github.com/kevoreilly/CAPEv2)
+- 🎓 M.Sc. in Cybersecurity, [University of Milan](https://www.unimi.it/)
 
-Looking ahead, my aspiration is to return to the United States and contribute to the dynamic landscape of cybersecurity. I am excited about the prospect of leveraging my diverse skill set and experiences to tackle complex challenges and drive impactful solutions in this ever-evolving field.
+## Tech I use most
 
-* 🌍  I'm based in Varese, Italy
-* 🖥️  See my portfolio at [My Portfolio](http://ferrario.dev)
-* ✉️  You can contact me at [andrea@ferrario.dev](mailto:andrea@ferrario.dev)
-* 🧠  I'm learning PT Testing Process and getting my M.Sc. in Cybersec
-* 🤝  I'm open to collaborating on CyberSEC projects
+`Go` · `Python` · `TypeScript` · `Bash` · `Kubernetes` · `Flux` · `Docker` · `Linux` · `WireGuard / NetBird` ·
+`authentik` · `VictoriaMetrics / VictoriaLogs` · `Grafana` · `Wazuh` · `CrowdSec` · `Proxmox`
 
-### Skills
+## Get in touch
 
-
-<p align="left">
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
-</p>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.facebook.com/andrea.ferrario17" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/andreaF17" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/andrea.ferrario17" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/andrea-ferrario17/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/10384456/andrea-ferrario" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/andreaF17"><img src="https://github-readme-stats.vercel.app/api?username=andreaF17&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=27272a&hide_border=true&show_icons=true" alt="andreaF17's GitHub stats" /></a>
+[ferrario.dev](https://ferrario.dev) · [andrea@ferrario.dev](mailto:andrea@ferrario.dev) ·
+[LinkedIn](https://www.linkedin.com/in/andrea-ferrario17/)
