@@ -18,10 +18,7 @@ and running real infrastructure to learn how it breaks.
 | Project | What it is |
 |---|---|
 | [**MazeDNS**](https://github.com/amaze-labs/MazeDNS) | Self-hosted DNS filtering: blocklists, AI-assisted domain classification, one control plane for resolvers on many sites, DoH/DoT |
-| [**MazeRegistryUI**](https://github.com/amaze-labs/MazeRegistryUI) | See what is inside your container registries: images, tags and sizes |
-| [**MazeCD**](https://github.com/amaze-labs/MazeCD) | Mobile-first PWA to watch several ArgoCD instances from one screen |
 | [**esimctl**](https://github.com/AndreaF17/esimctl) | Native eSIM (SGP.22) manager for MBIM modems on Linux, with a TUI |
-| [**netbird-glinet-integration**](https://github.com/AndreaF17/netbird-glinet-integration) | The NetBird VPN client packaged for GL.iNet routers |
 | [**CVE-2024-44349**](https://github.com/AndreaF17/PoC-CVE-2024-44349) | SQL injection I found in Anteeo WMS 4.7.31, with a proof of concept |
 
 More under [**amaze-labs**](https://github.com/amaze-labs), where I publish self-hosted tools for home labs.
