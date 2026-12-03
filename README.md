@@ -19,9 +19,15 @@ and running real infrastructure to learn how it breaks.
 |---|---|
 | [**MazeDNS**](https://github.com/amaze-labs/MazeDNS) | Self-hosted DNS filtering: blocklists, AI-assisted domain classification, one control plane for resolvers on many sites, DoH/DoT |
 | [**esimctl**](https://github.com/AndreaF17/esimctl) | Native eSIM (SGP.22) manager for MBIM modems on Linux, with a TUI |
-| [**CVE-2024-44349**](https://github.com/AndreaF17/PoC-CVE-2024-44349) | SQL injection I found in Anteeo WMS 4.7.31, with a proof of concept |
+| [**credx**](https://github.com/AndreaF17/credx) | OSINT tool for leaked credentials in penetration tests: Intelligence X and local breach dumps, by domain, email or person, with an HTML report |
 
 More under [**amaze-labs**](https://github.com/amaze-labs), where I publish self-hosted tools for home labs.
+
+## Vulnerabilities I found
+
+| CVE | Product | Severity | Description |
+|---|---|---|---|
+| [**CVE-2024-44349**](https://nvd.nist.gov/vuln/detail/CVE-2024-44349) | Anteeo B2B WMS < 4.7.34 | Critical (CVSS 9.8) | Unauthenticated SQL injection in the login portal's username parameter: an attacker with no account can run arbitrary SQL on the backing Microsoft SQL Server and read the database. [Write-up](https://blog.cybergon.com/posts/cve-2024-44349/) · [PoC](https://github.com/AndreaF17/PoC-CVE-2024-44349) |
 
 ## Background
 
@@ -30,12 +36,19 @@ More under [**amaze-labs**](https://github.com/amaze-labs), where I publish self
   distributed malware analysis platform built on [CAPEv2](https://github.com/kevoreilly/CAPEv2)
 - 🎓 M.Sc. in Cybersecurity, [University of Milan](https://www.unimi.it/)
 
-## Tech I use most
+## Toolbox
 
-`Go` · `Python` · `TypeScript` · `Bash` · `Kubernetes` · `Flux` · `Docker` · `Linux` · `WireGuard / NetBird` ·
-`authentik` · `VictoriaMetrics / VictoriaLogs` · `Grafana` · `Wazuh` · `CrowdSec` · `Proxmox`
+| | |
+|---|---|
+| **Offense** | Burp Suite · Nmap · NetExec · Impacket · BloodHound · Mythic C2 · Nuclei |
+| **Defense** | Wazuh · CrowdSec WAF · VictoriaLogs · Grafana alerting · Fluent Bit |
+| **Infrastructure** | Kubernetes (K3s) · Flux GitOps · Proxmox · NetBird / WireGuard · authentik SSO · Traefik |
+| **Code** | Go · Python · TypeScript · Bash |
 
 ## Get in touch
 
-[ferrario.dev](https://ferrario.dev) · [andrea@ferrario.dev](mailto:andrea@ferrario.dev) ·
-[LinkedIn](https://www.linkedin.com/in/andrea-ferrario17/)
+<p>
+  <a href="https://ferrario.dev"><img src="https://img.shields.io/badge/ferrario.dev-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:andrea@ferrario.dev"><img src="https://img.shields.io/badge/andrea@ferrario.dev-27272a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/andrea-ferrario17/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
