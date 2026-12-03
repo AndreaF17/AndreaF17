@@ -27,14 +27,19 @@ More under [**amaze-labs**](https://github.com/amaze-labs), where I publish self
 
 | CVE | Product | Severity | Description |
 |---|---|---|---|
-| [**CVE-2024-44349**](https://nvd.nist.gov/vuln/detail/CVE-2024-44349) | Anteeo B2B WMS < 4.7.34 | Critical (CVSS 9.8) | Unauthenticated SQL injection in the login portal's username parameter: an attacker with no account can run arbitrary SQL on the backing Microsoft SQL Server and read the database. [Write-up](https://blog.cybergon.com/posts/cve-2024-44349/) · [PoC](https://github.com/AndreaF17/PoC-CVE-2024-44349) |
+| [**CVE-2026-51366**](https://ferrario.dev/articles/cve-2026-51366/) | Vedo Suite 1.2.5 (Bottinelli Informatica) | Critical (CVSS 9.9) | Authenticated SQL injection in the chat API: stacked queries and `xp_cmdshell` turn it into command execution on the database host. [Advisory](https://ferrario.dev/articles/cve-2026-51366/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-51366) |
+| [**CVE-2026-51367**](https://ferrario.dev/articles/cve-2026-51367/) | Vedo Suite 1.2.5 (Bottinelli Informatica) | High (CVSS 8.7) | IDOR in the chat and FTP APIs: they trust a user name sent by the client, so any logged-in user can read another user's chats and files. [Advisory](https://ferrario.dev/articles/cve-2026-51367/) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-51367) |
+| [**CVE-2024-44349**](https://ferrario.dev/articles/cve-2024-44349/) | Anteeo B2B WMS < 4.7.34 | Critical (CVSS 9.8) | Unauthenticated SQL injection in the login portal's username parameter: an attacker with no account can run arbitrary SQL on the backing Microsoft SQL Server and read the database. [Write-up](https://ferrario.dev/articles/cve-2024-44349/) · [PoC](https://github.com/AndreaF17/PoC-CVE-2024-44349) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-44349) |
+
+All of them, with the details: [ferrario.dev/vulnerabilities](https://ferrario.dev/vulnerabilities/).
 
 ## Background
 
-- 🇺🇸 Exchange year in Knoxville, Tennessee, where a mentor in the field introduced me to penetration testing
-- 🎓 B.Sc. in Computer Science, [University of Insubria](https://www.uninsubria.it/): thesis internship on a
-  distributed malware analysis platform built on [CAPEv2](https://github.com/kevoreilly/CAPEv2)
 - 🎓 M.Sc. in Cybersecurity, [University of Milan](https://www.unimi.it/)
+- 🎓 B.Sc. in Computer Science, [University of Insubria](https://www.uninsubria.it/): thesis internship on a
+  [distributed malware analysis platform](https://ferrario.dev/articles/distributed-malware-analysis-system/) built on
+  [CAPEv2](https://github.com/kevoreilly/CAPEv2)
+- 🇺🇸 Exchange year in Knoxville, Tennessee, where a mentor in the field introduced me to penetration testing
 
 ## Toolbox
 
